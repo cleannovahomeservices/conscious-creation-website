@@ -8,53 +8,49 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="cc-styles.css">
+<link rel="stylesheet" href="cc-styles.css?v=2">
+<link rel="canonical" href="https://consciouscreation.art/contact">
+<link rel="alternate" hreflang="en" href="https://consciouscreation.art/contact"><link rel="alternate" hreflang="es" href="https://consciouscreation.art/es/contact">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Conscious Creation">
+<meta property="og:title" content="Contact — Conscious Creation"><meta property="og:description" content="Reach out to Constantin Cranz — for the books, the companion, ways to work directly, or simply to write. You will hear back personally.">
+<meta property="og:url" content="https://consciouscreation.art/contact"><meta property="og:image" content="https://consciouscreation.art/img/share-en.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
 <!-- TOP BAR -->
-<div class="topbar solid" id="topbar">
-  <a href="index.html" class="brand"><span class="glyph">❖</span> Conscious Creation</a>
-  <nav>
-    <a href="books.html">Books</a>
-    <a href="app.html">App</a>
-    <a href="coaching.html">Coaching</a>
-    <a href="about.html">About</a>
-    <a href="es/contact.html" class="lang">ES</a>
-  </nav>
-</div>
+<header id="top"><div class="w"><a class="m" href="index.html"><i>❖</i>Conscious Creation</a><nav aria-label="Site"><a href="books.html">Books</a><a href="app.html">App</a><a href="coaching.html">Coaching</a><a href="about.html">About</a><a href="es/contact.html" lang="es">Español</a></nav></div></header>
 
 <!-- PAGE HERO -->
-<header class="page-hero">
-  <div class="hero-field">
-    <div class="orb a"></div><div class="orb b"></div><div class="orb d"></div>
-  </div>
+<section class="page-hero wide">
+  <img class="fill" src="img/hands.jpg" alt="Constantin by the sea with closed eyes and folded hands" style="object-position:56% 40%" fetchpriority="high">
   <div class="page-hero-inner">
     <div class="eyebrow">Contact</div>
     <h1>Reach out<em>The conversation begins here</em></h1>
     <p class="sub">For the books, the companion, ways to work directly, or simply to write — there is no wrong reason to begin.</p>
   </div>
-</header>
+</section>
 
 <!-- INTRO + CARDS -->
 <section class="block">
   <div class="wrap center">
-    <p class="lead reveal" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:var(--indigo);max-width:640px;margin:0 auto;">Every meaningful relationship in this work begins with a letter. Write — and you will hear back personally.</p>
+    <p class="lead" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:var(--indigo);max-width:640px;margin:0 auto;">Every meaningful relationship in this work begins with a letter. Write — and you will hear back personally.</p>
 
     <div class="contact-grid">
-      <div class="contact-card reveal">
+      <div class="contact-card">
         <div class="c-label">Email</div>
         <h3>Direct contact</h3>
         <p>For all inquiries — the books, the companion, ways to work directly, or simply to write.</p>
         <p style="margin-top:0.8rem;"><a href="mailto:constantincranz@gmail.com" class="c-email">constantincranz@gmail.com</a></p>
       </div>
-      <div class="contact-card reveal">
+      <div class="contact-card">
         <div class="c-label">The Year-Long Path</div>
         <h3>The Sovereign Year</h3>
         <p>The longest container lives on its own site.</p>
         <p style="margin-top:0.8rem;"><a href="https://constantincranz.com" class="c-email">constantincranz.com</a></p>
       </div>
-      <div class="contact-card reveal">
+      <div class="contact-card">
         <div class="c-label">Location</div>
         <h3>Based in Medellín</h3>
         <p>Constantin lives and works from Medellín, Colombia, and works internationally, across many cultures.</p>
@@ -66,18 +62,18 @@
 <!-- THE FORM -->
 <section class="block outcomes">
   <div class="wrap center">
-    <div class="section-label reveal">Write</div>
-    <h2 class="section-h2 reveal">The letter</h2>
-    <p class="reveal" style="max-width:520px;margin:1.2rem auto 0;color:var(--ink-soft);font-style:italic;font-size:1.1rem;">Use whichever feels easier — this form, or a direct email. Both arrive in the same place.</p>
+    <div class="section-label">Write</div>
+    <h2 class="section-h2">The letter</h2>
+    <p style="max-width:520px;margin:1.2rem auto 0;color:var(--ink-soft);font-style:italic;font-size:1.1rem;">Use whichever feels easier — this form, or a direct email. Both arrive in the same place.</p>
 
-    <form class="contact-form reveal" action="mailto:constantincranz@gmail.com" method="post" enctype="text/plain">
+    <form class="contact-form" action="mailto:constantincranz@gmail.com" method="post" enctype="text/plain">
       <div class="form-field">
         <label for="name">Your name</label>
-        <input type="text" id="name" name="name" required>
+        <input type="text" id="name" name="name" autocomplete="name" required>
       </div>
       <div class="form-field">
         <label for="email">Your email</label>
-        <input type="email" id="email" name="email" required>
+        <input type="email" id="email" name="email" autocomplete="email" required>
       </div>
       <div class="form-field">
         <label for="reason">What brings you</label>
@@ -88,9 +84,10 @@
         <textarea id="message" name="message" placeholder="Write as you would write to a friend. There is no template to follow." required></textarea>
       </div>
       <div style="margin-top:1.6rem;"><button type="submit" class="btn btn-primary">Send</button></div>
+      <p id="form-status" role="status"></p>
     </form>
 
-    <div class="callout reveal">
+    <div class="callout">
       <div class="label">A Word</div>
       <p>You will hear back personally — not from an assistant, not from an automation. Constantin reads each letter and responds. <em>This may take a few days. The teaching is patient.</em></p>
     </div>
@@ -99,32 +96,20 @@
 
 <!-- DECREE BAND -->
 <section class="decree-band">
-  <div class="decree reveal">The teacher does not call.<br>Life calls.<br><em>If life is calling — write.</em></div>
+  <img class="fill" src="img/shore.jpg" alt="" loading="lazy">
+  <div class="decree">The teacher does not call.<br>Life calls.<br><em>If life is calling — write.</em></div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <div class="f-brand">❖ Conscious Creation</div>
   <div class="f-tag">A teaching by Constantin Cranz</div>
-  <nav>
-    <a href="about.html">About</a>
-    <a href="books.html">Books</a>
-    <a href="app.html">App</a>
-    <a href="coaching.html">Coaching</a>
-    <a href="writings.html">Writings</a>
-    <a href="contact.html">Contact</a>
-    <a href="es/contact.html">Español</a>
-  </nav>
+  <nav aria-label="More"><a href="about.html">About</a><a href="books.html">Books</a><a href="app.html">App</a><a href="coaching.html">Coaching</a><a href="writings.html">Writings</a><a href="contact.html">Contact</a><a href="https://constantincranz.com">The Sovereign Year</a></nav>
   <div class="f-copy">© Conscious Creation · Medellín, Colombia · The teachings are universal; the synthesis is ours.</div>
 </footer>
 
-<script src="cc-site.js"></script>
-
-
-
-
-
-
+<script src="cc-config.js"></script>
+<script src="cc-site.js?v=2"></script>
 
   <!-- Chatbot: Constantin -->
   <script>window.ChatbotConfig={chatbotId:"84521477-27ee-4547-ac39-4502437dc851",name:"Constantin",primaryColor:"#8B7355",secondaryColor:"#2C3E50",style:"minimal",icon:"chat",greeting:"Hello, how can I help you?"};</script>

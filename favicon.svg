@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="64" height="64">
-  <!-- Conscious Creation Mark — Four-pointed star in gold -->
-  <polygon points="50,8 57,43 92,50 57,57 50,92 43,57 8,50 43,43" fill="#b8924a"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1f1647"/><g fill="#d9c08a"><path d="M32 11l8 8-8 8-8-8zM32 37l8 8-8 8-8-8zM19 24l8 8-8 8-8-8zM45 24l8 8-8 8-8-8z"/></g></svg>
